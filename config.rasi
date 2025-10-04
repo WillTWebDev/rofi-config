@@ -1,0 +1,34 @@
+
+@theme "/usr/share/rofi/themes/fullscreen-preview.rasi"
+
+* {
+    border: 0;
+}
+
+configuration {
+    display-drun: "Applications:";
+    display-window: "Windows:";
+    drun-display-format: "{icon} {name}";
+    font: "Fira Code Medium 9";
+    modi: "window,run,drun,combi";
+    show-icons: true;
+    icon-theme: "Papirus";
+}
+
+window {
+    background-color: #007700AA;
+}
+
+element {
+    background-color: #0000AA99;
+}
+
+inputbar {
+    border: 1px dash;
+    border-color: #66AA33;
+    background-color: #9933AA;
+}
+
+entry {
+    placeholder-color: #FFF200;
+}
